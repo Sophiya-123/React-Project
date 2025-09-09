@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SCP-002",
+    "title": "SCP-002",
+    "object_class": "Euclid",
+    "image": "/800px-SCP002.jpg",
+    "description": "SCP-002 appears to be a large, fleshy, tumor-like growth of unknown origin. The surface resembles that of a human heart and it has the ability to create rooms within itself that are connected to an unknown dimension.",
+    "special_containment_procedures": "SCP-002 is to be contained in a locked, reinforced chamber with no fewer than 2 armed guards at all times. Entry is strictly forbidden without approval from Level 4 personnel."
+  },
+  {
+    "id": "SCP-003",
+    "title": "SCP-003",
+    "object_class": "Safe",
+    "image": "/scp003.png",
+    "description": "SCP-003 is a set of various mechanical devices that, when combined, can repair damaged electronic circuits. It is primarily composed of several integrated circuits and wires with anomalous properties.",
+    "special_containment_procedures": "SCP-003 is kept in a secured locker at Site 19. Access is limited to researchers working directly on electronics. Any experiments must be approved by Level 3 or higher."
+  },
+  {
+    "id": "SCP-004",
+    "title": "SCP-004",
+    "object_class": "Euclid",
+    "image": "/SCP004_door.jpg",
+    "description": "SCP-004 consists of an old wooden barn door (SCP-004-1) and a set of twelve rusted steel keys (SCP-004-2 through SCP-004-13). The door itself is the entrance to an abandoned factory in [DATA EXPUNGED].",
+    "special_containment_procedures": "When handling SCP-004-2 through SCP-004-13, proper procedures are vital. The objects are not permitted to be moved off-site unless accompanied by two Level 4 security personnel. Under no circumstances should any other component of SCP-004 be taken through SCP-004-1."
+  },
+  {
+    "id": "SCP-005",
+    "title": "SCP-005",
+    "object_class": "Safe",
+    "image": "/SCP-005.jpg",
+    "description": "In appearance, SCP-005 resembles an ornate key, displaying the characteristics of a typical mass produced key used in the 1920s. SCP-005 seems to have the unique ability to open any and all forms of lock, mechanical or digital.",
+    "special_containment_procedures": "Approval of at least one Level 4 personnel is required for removal of SCP-005 from containment. SCP-005 may only be used under supervision and may not be removed from Foundation property."
+  },
+  {
+    "id": "SCP-006",
+    "title": "SCP-006",
+    "object_class": "Safe",
+    "image": "/scp006.jpg",
+    "description": "SCP-006 is a small spring located 60 km west of Astrakhan. The water it emits appears to be ordinary mineral water, but it produces remarkable regenerative and immune-boosting effects in humans and higher primates.",
+    "special_containment_procedures": "Personnel interacting with SCP-006 must wear modified Class VI BNC suits. Procedures involving extraction of liquid require approval by three O5 personnel. Any contact with SCP-006 or its liquid requires quarantine and termination after research."
+  }
+]
